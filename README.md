@@ -1,8 +1,2 @@
 # DIABETES_PREDICTION
-Diasure (prev titled GlucoGuard)<br/>
-Authors-<br/>
-M. Vijaya Sathvika <br/>
-M. Satvika <br/>
-M.Amrutha<br/>
-M.Lohitha <br/>
-N.Pooja 
+A Diabetes Risk Prediction model that takes biomarkers like Glucose levels , age , BMI and also DPF(Diabetes Pedigree Function) in order to assess an individuals chances of suffering from diabetes. 
